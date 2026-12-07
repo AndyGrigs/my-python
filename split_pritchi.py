@@ -1,7 +1,7 @@
 from pathlib import Path
 
 SRC = Path("pritchi_all.txt")
-OUT = Path("chri_pr")
+OUT = Path("chri_nasr")
 PARTS = 5
 SEP = "\n\n\n"  # stories are separated by two blank lines
 

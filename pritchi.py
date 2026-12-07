@@ -5,7 +5,7 @@ from urllib.parse import urljoin
 import requests
 from bs4 import BeautifulSoup
 
-CATALOG_URL = "https://wisdomlib.ru/catalog/hristianskie-pritchi"   # адреса сторінки каталогу
+CATALOG_URL = "https://wisdomlib.ru/catalog/pritchi-pro-hodju-nasreddina"   # адреса сторінки каталогу
 LINK_SELECTOR = "div.story a"
 TITLE_SELECTOR = "div.heading h1"
 TEXT_SELECTOR = "#story-detail .text"
