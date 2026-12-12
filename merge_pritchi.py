@@ -10,5 +10,5 @@ for f in files:
     lines = [l for l in lines if not l.strip().startswith(("http://", "https://"))]
     parts.append("\n".join(lines).strip())
 
-Path("pritchi_arm.txt").write_text("\n\n\n".join(parts), encoding="utf-8")
+Path("pritchi_afr.txt").write_text("\n\n\n".join(parts), encoding="utf-8")
 print("Об'єднано файлів:", len(parts))
